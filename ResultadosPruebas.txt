@@ -1,0 +1,8 @@
+CP01 - Catálogo original: esperado=4, obtenido=4 - CORRECTO
+CP02 - Igual a ambos límites: esperado=1, obtenido=1 - CORRECTO
+CP03 - Solo cumple calificación: esperado=0, obtenido=0 - CORRECTO
+CP04 - Solo cumple año: esperado=0, obtenido=0 - CORRECTO
+CP05 - Ninguno cumple: esperado=0, obtenido=0 - CORRECTO
+CP06 - Todos cumplen: esperado=7, obtenido=7 - CORRECTO
+CP07 - Matriz vacía: esperado=0, obtenido=0 - CORRECTO
+RESUMEN: 7/7 pruebas correctas
